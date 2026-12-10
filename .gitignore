@@ -1,2 +1,7 @@
-
 /test
+.netlify/
+.agents/
+.vscode/
+**/node_modules/
+**/build/
+/dist/
